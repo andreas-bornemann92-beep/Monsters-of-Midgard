@@ -1,0 +1,13 @@
+{
+  "schema": "MC-005/1",
+  "parent": null,
+  "files": {
+    "START_HIER.md": {
+      "sha256": "ae311342d4128c90e1cdefcf11a5a430e753bfc92d099f6c8c6d5dd95eabdcff",
+      "size": 143,
+      "chunks": [
+        "ae311342d4128c90e1cdefcf11a5a430e753bfc92d099f6c8c6d5dd95eabdcff"
+      ]
+    }
+  }
+}
