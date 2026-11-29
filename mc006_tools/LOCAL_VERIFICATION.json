@@ -1,0 +1,31 @@
+{
+  "schema": "MC006-test-report/1",
+  "scope": "LOCAL test repository, not GitHub full backup",
+  "database": {
+    "baseline": 13784,
+    "delta": 20,
+    "files": 13804,
+    "objects": 3704,
+    "revision": 1,
+    "integrity": "ok"
+  },
+  "localIndependentGitRecovery": {
+    "archivesByteIdentical": 3,
+    "dataCommit": "a9b9c11c5f0775bee19e615432e9a9a6136a4e55",
+    "receiptCommit": "d2a8ee5a2913a7a295bb81124be0c3c6ba9ee089",
+    "freshDatabaseVerified": true
+  },
+  "tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "publicScreening": {
+    "uniquePayloads": 3918,
+    "logicalPaths": 13784,
+    "nestedEntries": 440,
+    "findings": 0,
+    "exhaustive": false
+  },
+  "remoteComplete": false,
+  "deleteLibrary": false
+}
