@@ -1,0 +1,29 @@
+{
+  "schema": "MC-006/1",
+  "status": "PARTIAL_REMOTE_BACKUP",
+  "localMasterRevision": 1,
+  "localVerifiedFiles": 13804,
+  "localVerifiedObjects": 3704,
+  "requiredBaseline": [
+    {
+      "name": "PM007.zip",
+      "bytes": 510596030,
+      "sha256": "b1ac4b9444ec20dc8dcb7c711c3aa92fcb0f06a831f8908dd4d3d5f0d53be3aa",
+      "remote": false
+    },
+    {
+      "name": "MC002.zip",
+      "bytes": 4536,
+      "sha256": "5df71b78a71ae93db1918d4a47608c8212c55ed224f08aaa91caff395e0bf5af",
+      "remote": true,
+      "path": "mc006_tools/MC002.zip"
+    },
+    {
+      "name": "MC003.zip",
+      "bytes": 30398,
+      "sha256": "567882853f068e6c22567495e1139f4033d2b862393c35abcb2e8e818cfcd50f",
+      "remote": false
+    }
+  ],
+  "deleteLibrary": false
+}
